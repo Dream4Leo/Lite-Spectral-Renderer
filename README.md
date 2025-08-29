@@ -67,7 +67,7 @@ lsr path/to/scene.xml path/to/output
 >
 > 绝对误差直方图分布如下，平均值为0.004。
 >
->   ![](example\cornell-box\cornell-box_4096_histogram_ae.png)
+>   ![cornell-box_4096_histogram_ae](example/cornell-box/cornell-box_4096_histogram_ae.png)
 
 
 
