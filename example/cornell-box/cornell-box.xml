@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<integrator type="path">
+  <sampler type="independent" spp="4096"/>
+</integrator>
+<camera type="perspective" fovy="39.3077">
+  <filter type="box"/>
+  <film type="hdr" width="1024" height="1024"/>
+	<eye x="278.0" y="273.0" z="-800.0"/> 
+	<lookat x="278.0" y="273.0" z="-799.0"/> 
+	<up x="0.0" y="1.0" z="0.0"/> 
+</camera>
+<scene>
+  <shape type="obj" filepath="cornell-box.obj">
+    <light mtlname="Light" radiance="34.0, 24.0, 8.0"/>
+  </shape>
+</scene>
+

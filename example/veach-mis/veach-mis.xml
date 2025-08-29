@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<integrator type="path" max_depth="-1">
+  <sampler type="independent" spp="16"/>
+</integrator>
+<camera type="perspective" fovy="20.1143">
+  <film type="hdr" width="1280" height="720">
+    <filter type="box"/>
+  </film>
+	<eye x="28.2792" y="5.2" z="1.23612e-06"/> 
+	<lookat x="0.0" y="2.8" z="0.0"/> 
+	<up x="0.0" y="1.0" z="0.0"/> 
+</camera>
+<scene>
+  <shape type="obj" filepath="veach-mis.obj">
+    <light mtlname="light1" radiance="300,300,300"/>
+    <light mtlname="light2" radiance="50,50,50"/>
+    <light mtlname="light3" radiance="10,10,10"/>
+  </shape>
+</scene>

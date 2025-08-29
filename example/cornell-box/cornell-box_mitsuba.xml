@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<scene version="0.6.0">
+
+<integrator type="path"/>
+  
+<sensor type="perspective">
+  <float name="fov" value="39.3077"/>
+  <string name="fovAxis" value="y"/>
+  <transform name="toWorld">
+    <lookat origin="278, 273, -800" target="278, 273, -799" up="0, 1, 0"/>
+  </transform>
+  <film type="hdrfilm">
+    <integer name="width" value="1024"/>
+    <integer name="height" value="1024"/>
+    <boolean name="banner" value="false" />
+    <rfilter type="box"/>
+  </film>
+  <sampler type="independent">
+    <integer name="seed" value="233"/>
+    <integer name="sampleCount" value="4096"/>
+  </sampler>
+</sensor>
+
+<shape type="obj">
+  <string name="filename" value="cornell-box_mitsuba.obj"/>
+  <bsdf type="diffuse">
+    <rgb name="reflectance" value="0.79, 0.76, 0.73"/>
+  </bsdf>
+</shape>
+
+<shape type="rectangle">
+  <transform name="toWorld">
+    <scale x="279.6" y="274.4"/>
+    <rotate y="1" angle="-90"/>
+    <translate x="555.99" y="274.4" z="279.6"/>
+  </transform>
+  <bsdf type="diffuse">
+    <rgb name="reflectance" value="0, 0.24, 0.9"/>
+  </bsdf>
+</shape>
+
+<shape type="rectangle">
+  <transform name="toWorld">
+    <scale x="279.6" y="274.4"/>
+    <rotate y="1" angle="90"/>
+    <translate x="0.01" y="274.4" z="279.6"/>
+  </transform>
+  <bsdf type="diffuse">
+    <rgb name="reflectance" value="0.2, 0.76, 0"/>
+  </bsdf>
+</shape>
+
+<shape type="rectangle">
+  <transform name="toWorld">
+    <scale x="65" y="52.5"/>
+    <rotate x="1" angle="90"/>
+    <translate x="278" y="548.79" z="279.5"/>
+  </transform>
+  <emitter type="area">
+    <rgb name="radiance" value="34, 24, 8"/>
+  </emitter>
+</shape>
+
+<shape type="rectangle">
+  <transform name="toWorld">
+    <scale x="65" y="52.5"/>
+    <rotate x="1" angle="90"/>
+    <translate x="278" y="548.8" z="-120.5"/>
+  </transform>
+  <emitter type="area">
+    <rgb name="radiance" value="34, 24, 8"/>
+  </emitter>
+</shape>
+
+</scene>
+
